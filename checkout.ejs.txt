@@ -1,0 +1,62 @@
+<%- include("partials/header") %>
+
+<div class="container py-5">
+
+<h2>Checkout</h2>
+
+<div class="card">
+
+<div class="card-body">
+
+<h4>Total : ₹299</h4>
+
+<button id="payBtn"
+class="btn btn-primary">
+
+Pay with Razorpay
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+
+document.getElementById("payBtn").onclick=async()=>{
+
+const res=await fetch("/create-order");
+
+const order=await res.json();
+
+const options={
+
+key:"<%= process.env.RAZORPAY_KEY_ID %>",
+
+amount:order.amount,
+
+currency:"INR",
+
+order_id:order.id,
+
+name:"PDF Store",
+
+handler:function(){
+
+window.location="/payment-success";
+
+}
+
+};
+
+new Razorpay(options).open();
+
+}
+
+</script>
+
+<%- include("partials/footer") %>

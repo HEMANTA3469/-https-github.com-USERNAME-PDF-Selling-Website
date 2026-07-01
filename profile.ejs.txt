@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+<div class="container py-5">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h2>My Profile</h2>
+
+<hr>
+
+<h5>Name : <%= user.name %></h5>
+
+<h5>Email : <%= user.email %></h5>
+
+</div>
+
+</div>
+
+</div>
+
+<%- include("partials/footer") %>

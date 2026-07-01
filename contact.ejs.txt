@@ -1,0 +1,45 @@
+<%- include("partials/header") %>
+
+<div class="container py-5">
+
+<h1>Contact Us</h1>
+
+<form>
+
+<div class="mb-3">
+
+<input class="form-control"
+
+placeholder="Your Name">
+
+</div>
+
+<div class="mb-3">
+
+<input class="form-control"
+
+placeholder="Email">
+
+</div>
+
+<div class="mb-3">
+
+<textarea class="form-control"
+
+rows="5"
+
+placeholder="Message"></textarea>
+
+</div>
+
+<button class="btn btn-primary">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+<%- include("partials/footer") %>

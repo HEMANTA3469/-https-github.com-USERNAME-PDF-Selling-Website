@@ -1,0 +1,27 @@
+<%- include("partials/header") %>
+
+<div class="container py-5 text-center">
+
+<h1 class="text-success">
+
+Payment Successful
+
+</h1>
+
+<p>
+
+Your PDF is ready to download.
+
+</p>
+
+<a href="/download/javascript.pdf"
+
+class="btn btn-success">
+
+Download PDF
+
+</a>
+
+</div>
+
+<%- include("partials/footer") %>

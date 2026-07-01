@@ -1,0 +1,5 @@
+Website Name
+Logo Upload
+Contact Email
+Razorpay Keys
+SMTP Email Settings

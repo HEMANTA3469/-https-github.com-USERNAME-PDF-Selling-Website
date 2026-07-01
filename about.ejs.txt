@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+<div class="container py-5">
+
+<h1>About Us</h1>
+
+<p>
+
+Welcome to our PDF Selling Website.
+
+We provide premium study materials,
+
+competitive exam notes,
+
+eBooks,
+
+and educational resources.
+
+</p>
+
+</div>
+
+<%- include("partials/footer") %>

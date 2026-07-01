@@ -1,0 +1,52 @@
+<%- include("../partials/header") %>
+
+<div class="container py-5">
+
+<div class="d-flex justify-content-between mb-3">
+    <h2>Manage PDFs</h2>
+
+    <a href="/admin/products/add" class="btn btn-success">
+        Add PDF
+    </a>
+</div>
+
+<table class="table table-bordered">
+
+<thead>
+
+<tr>
+
+<th>Title</th>
+<th>Category</th>
+<th>Price</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>JavaScript Guide</td>
+<td>Programming</td>
+<td>₹299</td>
+
+<td>
+
+<a class="btn btn-warning btn-sm">Edit</a>
+
+<a class="btn btn-danger btn-sm">Delete</a>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<%- include("../partials/footer") %>
